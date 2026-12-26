@@ -3,7 +3,7 @@
 
 package:
   name: r-fcopulae
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 08092dab6c53ae9d4000210fb784bf9d6ef2e8afc58afcde508f11f61448277d
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
